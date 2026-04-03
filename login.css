@@ -1,0 +1,97 @@
+/* Background halaman */
+body {
+    margin: 0;
+    padding: 0;
+    font-family: Segoe UI, Arial, sans-serif;
+    background: linear-gradient(to bottom right, #4a90e2, #6fc3df);
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* Box login */
+.login-box {
+    width: 380px;
+    background: rgba(255, 255, 255, 0.95);
+    padding: 30px;
+    border-radius: 16px;
+    box-shadow: 0 8px 30px rgba(0,0,0,0.25);
+    animation: fadeIn 0.7s ease;
+}
+
+/* Animasi masuk */
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(-10px); }
+    to   { opacity: 1; transform: translateY(0); }
+}
+
+/* Judul login */
+.login-box h2 {
+    text-align: center;
+    color: #0d3b66;
+    font-weight: bold;
+    margin-bottom: 20px;
+}
+
+/* Input field */
+.login-box input {
+    width: 100%;
+    padding: 12px;
+    margin: 10px 0 15px;
+    border: 1px solid #4a90e2;
+    border-radius: 10px;
+    background: #eef6fb;
+    outline: none;
+    transition: 0.3s;
+}
+
+/* Efek focus */
+.login-box input:focus {
+    background: white;
+    border-color: #0d3b66;
+    box-shadow: 0 0 4px rgba(0, 59, 102, 0.4);
+}
+
+/* Tombol login */
+.login-box button {
+    width: 100%;
+    padding: 12px;
+    background: #0d3b66;
+    border: none;
+    border-radius: 10px;
+    color: white;
+    font-size: 16px;
+    cursor: pointer;
+    margin-top: 5px;
+    transition: 0.3s;
+}
+
+.login-box button:hover {
+    background: #145a8e;
+}
+
+/* Pesan error */
+.error {
+    background: #ffe5e5;
+    color: #b30000;
+    padding: 10px;
+    text-align: center;
+    border-radius: 8px;
+    margin-bottom: 15px;
+}
+
+/* Link menu bawah */
+.menu-link {
+    margin-top: 15px;
+    text-align: center;
+}
+
+.menu-link a {
+    color: #0d3b66;
+    text-decoration: none;
+}
+
+.menu-link a:hover {
+    text-decoration: underline;
+}
